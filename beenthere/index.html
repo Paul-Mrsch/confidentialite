@@ -16,8 +16,9 @@
 
 <h2>Services externes</h2>
 <ul>
-<li><strong>Serveurs Overpass (données OpenStreetMap)</strong> : pour afficher les routes et analyser vos trajets, l’app leur demande celles de la zone concernée, par carrés d’environ 1,7 km de côté. Ils reçoivent donc une zone approximative, jamais votre tracé ni votre position exacte. Le serveur principal est overpass-api.de. S’il est indisponible, l’app peut utiliser overpass.private.coffee ou maps.mail.ru, ce dernier étant exploité par une société russe.</li>
-<li><strong>Apple</strong> : fonds de carte et, le cas échéant, iCloud.</li>
+<li><strong>Apple (iCloud)</strong> : pour afficher les routes et analyser vos trajets, l’app télécharge des fichiers de routes depuis iCloud, par carrés d’environ 14 km de côté. Apple reçoit donc une zone approximative, jamais votre tracé ni votre position exacte. Apple fournit aussi les fonds de carte et, le cas échéant, la synchronisation iCloud.</li>
+<li><strong>Serveurs Overpass (données OpenStreetMap)</strong> : ils sont utilisés seulement si ces fichiers ne couvrent pas la zone ou sont indisponibles, par carrés d’environ 1,7 km de côté. Le serveur principal est overpass-api.de. S’il est indisponible, l’app peut utiliser overpass.private.coffee.</li>
+<li><strong>Versions 0.1 (1) et 0.1 (2)</strong> : elles utilisent uniquement Overpass et peuvent aussi faire appel à maps.mail.ru, exploité par une société russe.</li>
 </ul>
 <p>Comme pour toute connexion à Internet, ces services reçoivent aussi votre adresse IP. Ils appliquent leur propre politique de confidentialité et peuvent traiter des données hors de l’Union européenne.</p>
 
