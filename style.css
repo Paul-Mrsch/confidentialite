@@ -1,4 +1,5 @@
 :root{color-scheme:light dark}
 body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
 h1{font-size:1.9rem;line-height:1.2}h2{font-size:1.25rem;margin-top:2.2rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .2rem}h3+p{margin-top:.2rem}
 li{margin:.4rem 0}.date{opacity:.7}
